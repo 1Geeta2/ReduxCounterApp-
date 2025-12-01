@@ -18,13 +18,15 @@ export function Counter() {
         </button>   
         <span style={{fontSize:"25px", border:"2px solid black",padding:"2px"}}>{count}</span>
 
-
+{/* testin */}
         <button style={{backgroundColor:" #920545aa", border:"2px solid black",marginLeft:"20px"}}
           aria-label="Decrement value"
           onClick={() => dispatch(decrement())}
         >
           Decrement
         </button> <br/> <br/>
+
+        {/* testing 2git  */}
 
         <button style={{backgroundColor:" #920545aa", border:"3px solid black",fontSize:"24px"}}
           aria-label="Reset"
