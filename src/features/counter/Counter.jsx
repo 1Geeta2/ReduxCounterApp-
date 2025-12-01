@@ -26,6 +26,8 @@ export function Counter() {
           Decrement
         </button> <br/> <br/>
 
+        
+
         <button style={{backgroundColor:" #920545aa", border:"3px solid black",fontSize:"24px"}}
           aria-label="Reset"
           onClick={() => dispatch(reset())}
